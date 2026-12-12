@@ -2,12 +2,6 @@ package com.mycompany.week_14_f_activity_1_java_array;
 
 import java.util.Scanner;
 
-/**
- * WEEK 14 - F_ACTIVITY 1 - Java Array
- * All 10 programs in one file with a selection menu.
- * Uses only arrays, loops, conditionals, methods and Scanner
- * (no ArrayList, collections, streams or built-in sorting).
- */
 public class WEEK_14_F_ACTIVITY_1_Java_Array {
 
     static Scanner sc = new Scanner(System.in);
